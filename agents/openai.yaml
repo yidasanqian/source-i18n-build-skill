@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source i18n Build"
+  short_description: "Localize source builds for open-source apps"
+  default_prompt: "Use $source-i18n-build to plan and execute a source-level localization build for this open-source project."
